@@ -1,0 +1,32 @@
+.dicecontainer{
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    margin-top: 50px;
+}
+.dicecontainer p{
+    font-size: 24px;
+}
+.dice{
+    cursor: pointer;
+}
+.dicecontainer button{
+   cursor: pointer;
+   color: white;
+   padding: 10px 18px;
+   background-color: black;
+   border-radius: 5px;
+   font-size: 20px;
+   min-width: 220px;
+   border: none;
+   transition: 0.4s background ease-in;
+   display: flex;
+   flex-direction: column;
+  margin: 20px;
+}
+.dicecontainer button:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    transition: 0.3s background ease-in;
+}
